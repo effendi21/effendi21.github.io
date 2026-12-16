@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Hyundai Semarang - Okto | Harga, Kredit, Test Drive</title>
+<meta name="description" content="Konsultasi mobil Hyundai di Semarang bersama Okto, Sales Consultant Hyundai Raden Patah. Creta, Stargazer, NEIRA, IONIQ 5, paket kredit, e-brosur, dan test drive.">
+<style>
+:root{--biru:#002c5f;--aksen:#0b74d1;--abu:#f4f6f8;--teks:#1d2733}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--teks);background:#fff;padding-bottom:80px}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e5e9ee;z-index:5}
+.wrap{max-width:1040px;margin:auto;padding:0 16px}
+.merek{font-weight:700;color:var(--biru);padding-top:10px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+nav a{white-space:nowrap;text-decoration:none;color:var(--teks);background:var(--abu);padding:8px 14px;border-radius:99px;font-size:14px}
+.hero{background:linear-gradient(135deg,var(--biru),var(--aksen));color:#fff;padding:56px 0}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.2;max-width:700px}
+.hero p{margin:12px 0 22px;font-size:18px}
+h2{color:var(--biru);margin-bottom:16px}
+section{padding:40px 0;scroll-margin-top:100px}
+section:nth-of-type(even){background:var(--abu)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.kartu{background:#fff;border:1px solid #e5e9ee;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.kartu img{width:100%;aspect-ratio:16/10;object-fit:contain;border-radius:8px}
+summary{cursor:pointer;color:var(--aksen)}
+table{width:100%;font-size:14px;border-collapse:collapse}
+td{padding:4px 0;border-bottom:1px solid #eee}
+td+td{text-align:right;white-space:nowrap}
+.grid{align-items:start}
+.harga{font-weight:700;color:var(--aksen)}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--biru);color:#fff;text-decoration:none;text-align:center;padding:11px 18px;border-radius:10px;font:600 15px system-ui,sans-serif}
+.btn.garis{background:#fff;color:var(--biru);border:1px solid var(--biru)}
+.hero .btn{background:#fff;color:var(--biru)}
+.aksi{display:flex;gap:8px;margin-top:auto;padding-top:8px}
+.aksi>*{flex:1}
+.filter{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.filter button{border:1px solid #cfd6de;background:#fff;color:var(--teks);padding:7px 16px;border-radius:99px;cursor:pointer}
+.filter button.aktif{background:var(--biru);color:#fff}
+ul{padding-left:20px}
+form{display:grid;gap:12px;max-width:520px}
+input,select{width:100%;padding:12px;border:1px solid #cfd6de;border-radius:10px;font:inherit;background:#fff;color:var(--teks)}
+footer{background:var(--biru);color:#fff;padding:28px 0;font-size:14px}
+.wa{position:fixed;right:16px;bottom:16px;background:#1f9d55;box-shadow:0 4px 14px #0004;z-index:9}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="merek" id="merek"></div>
+  <nav><a href="#mobil">Cari Mobil</a><a href="#tentang">Tentang Hyundai</a><a href="#brosur">E-Brosur</a><a href="#biaya">Paket Pembiayaan</a><a href="#kontak">Hubungi Saya</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1 id="judul">Sales Hyundai Semarang</h1>
+  <p id="subjudul"></p>
+  <a class="btn" href="#kontak">Konsultasi Gratis</a>
+</div></div>
+
+<section id="mobil"><div class="wrap"><h2>Cari Mobil</h2><div class="filter" id="filter"></div><div class="grid" id="daftar"></div><p id="catatan"></p></div></section>
+<section id="tentang"><div class="wrap"><h2>Tentang Hyundai</h2><div id="isiTentang"></div></div></section>
+<section id="brosur"><div class="wrap"><h2>E-Brosur</h2><div class="grid" id="daftarBrosur"></div></div></section>
+<section id="biaya"><div class="wrap"><h2>Paket Pembiayaan</h2><div class="grid" id="daftarPaket"></div><h3 style="margin:24px 0 8px">Syarat umum kredit</h3><ul id="syarat"></ul></div></section>
+
+<section id="kontak"><div class="wrap">
+  <h2>Hubungi Saya</h2>
+  <form id="form">
+    <input name="nama" placeholder="Nama Anda" aria-label="Nama Anda" required>
+    <input name="domisili" placeholder="Domisili (mis. Tembalang)" aria-label="Domisili" required>
+    <select name="mobil" id="pilih" aria-label="Mobil yang diminati"></select>
+    <select name="rencana" aria-label="Rencana beli"><option>Rencana beli bulan ini</option><option>1-3 bulan lagi</option><option>Masih cari info</option></select>
+    <select name="bayar" aria-label="Cara bayar"><option>Kredit</option><option>Cash</option><option>Belum tahu</option></select>
+    <button class="btn">Kirim lewat WhatsApp</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap" id="kaki"></div></footer>
+<a class="btn wa" id="wa" target="_blank" rel="noopener">Chat WhatsApp</a>
+
+<script src="data.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const wa = pesan => `https://wa.me/${DATA.whatsapp}?text=${encodeURIComponent(pesan)}`;
+const tautan = (href, teks, kelas='') => `<a class="btn ${kelas}" href="${href}" target="_blank" rel="noopener">${teks}</a>`;
+const halo = `Halo ${DATA.nama}, `;
+
+$('merek').textContent = `${DATA.nama} · ${DATA.jabatan}`;
+$('judul').textContent = DATA.judul;
+$('subjudul').textContent = DATA.subjudul;
+$('wa').href = wa(halo + 'saya mau tanya mobil Hyundai.');
+
+const rp = n => 'Rp' + n.toLocaleString('id-ID');
+const harga = m => !DATA.tampilkanHarga ? '<p class="harga">Harga: tanya via WA</p>' :
+  `<p class="harga">Mulai ${rp(Math.min(...m.varian.map(v=>v[1])))}</p>
+   <details><summary>Lihat semua tipe</summary><table>${m.varian.map(v=>`<tr><td>${v[0]}</td><td>${rp(v[1])}</td></tr>`).join('')}</table><small>${m.tambahan}</small></details>`;
+
+function tampil(kat){
+  $('daftar').innerHTML = DATA.mobil.filter(m => kat==='Semua' || m.kategori===kat).map(m => `
+    <article class="kartu">
+      ${m.foto ? `<img src="${m.foto}" alt="Hyundai ${m.nama}" loading="lazy">` : ''}
+      <h3>${m.nama}</h3><p>${m.info}</p>
+      ${harga(m)}
+      <div class="aksi">${tautan(wa(halo+`saya minta penawaran ${m.nama}.`),'Minta Penawaran')}${tautan(wa(halo+`saya mau test drive ${m.nama}.`),'Test Drive','garis')}</div>
+    </article>`).join('');
+  [...$('filter').children].forEach(b => b.classList.toggle('aktif', b.textContent===kat));
+}
+['Semua', ...new Set(DATA.mobil.map(m=>m.kategori))].forEach(k => {
+  const b = document.createElement('button'); b.textContent = k; b.onclick = () => tampil(k); $('filter').append(b);
+});
+tampil('Semua');
+$('catatan').textContent = DATA.tampilkanHarga ? DATA.catatanHarga : '';
+
+$('isiTentang').innerHTML = DATA.tentang.map(p=>`<p style="margin-bottom:10px">${p}</p>`).join('');
+$('daftarBrosur').innerHTML = DATA.mobil.map(m => `<div class="kartu"><h3>${m.nama}</h3><div class="aksi">${
+  m.brosur ? tautan(m.brosur,'Unduh Brosur') : tautan(wa(halo+`saya minta brosur ${m.nama}.`),'Minta brosur via WA','garis')}</div></div>`).join('');
+$('daftarPaket').innerHTML = DATA.paket.map(p => `<div class="kartu"><h3>${p.judul}</h3><p>${p.isi}</p><div class="aksi">${tautan(wa(halo+`saya mau simulasi kredit: ${p.judul}.`),'Minta Simulasi')}</div></div>`).join('');
+$('syarat').innerHTML = DATA.syaratKredit.map(s=>`<li>${s}</li>`).join('');
+$('pilih').innerHTML = DATA.mobil.map(m=>`<option>${m.nama}</option>`).join('');
+$('kaki').innerHTML = `<b>${DATA.nama}</b> · ${DATA.jabatan}<br>${DATA.cabang}<br>${DATA.alamat}<br><small>Website pribadi sales, bukan situs resmi PT Hyundai Motors Indonesia.</small>`;
+
+$('form').onsubmit = e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target));
+  location.href = wa(`${halo}saya ${f.nama} dari ${f.domisili}.\nMobil: ${f.mobil}\nRencana: ${f.rencana}\nPembayaran: ${f.bayar}`);
+};
+</script>
+</body>
+</html>
